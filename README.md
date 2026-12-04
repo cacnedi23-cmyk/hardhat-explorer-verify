@@ -1,6 +1,5 @@
 # @okxweb3/hardhat-explorer-verify
 
-
 [English](./README.md)
 [Chinese](./README_ZH.md)
 
